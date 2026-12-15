@@ -78,13 +78,13 @@ pins:
     io_type: analog
   - name: VDET
     io_type: analog
-  - name: VREF
+  - name: VCM
     io_type: analog
-  - name: VBIAS
+  - name: VBASE
     io_type: analog
-  - name: VTRIM
+  - name: INA_OUT_N
     io_type: analog
-  - name: INA_OUT
+  - name: INA_OUT_P
     io_type: analog
   - name: VDD
     io_type: power
