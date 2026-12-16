@@ -73,18 +73,18 @@ pins:
   - name: electrode_n
     io_type: analog
   - name: CLK
-    io_type: input_schmitt
+    io_type: input_schmitt  # CLK_PU and CLK_PD each held low through a separate on-chip resistor
   - name: START
     io_type: analog
   - name: VDET
     io_type: analog
-  - name: VCM
-    io_type: analog
-  - name: VBASE
-    io_type: analog
-  - name: INA_OUT_N
-    io_type: analog
-  - name: INA_OUT_P
-    io_type: analog
+  - name: VREF
+    io_type: analog  # Buffered VCM output (VCM_OUT)
+  - name: VBIAS
+    io_type: analog  # Negative INA output (INA_OUT_N)
+  - name: VTRIM
+    io_type: analog  # External integrator trim (VBASE)
+  - name: INA_OUT
+    io_type: analog  # Positive INA output (INA_OUT_P)
   - name: VDD
     io_type: power
