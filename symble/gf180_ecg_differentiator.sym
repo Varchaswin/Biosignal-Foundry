@@ -1,0 +1,32 @@
+v {xschem version=3.4.8RC file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=XDIFF1"
+}
+V {}
+S {}
+E {}
+B 4 0 0 180 140 {fill=no}
+L 4 -30 70 0 70 {}
+L 4 180 70 210 70 {}
+L 7 55 -30 55 0 {}
+L 7 100 -30 100 0 {}
+L 7 55 140 55 170 {}
+L 7 125 140 125 170 {}
+B 5 -32.5 67.5 -27.5 72.5 {name=VIN dir=in}
+B 5 52.5 -32.5 57.5 -27.5 {name=VREF dir=in}
+B 5 97.5 -32.5 102.5 -27.5 {name=VBIAS_DIFF dir=in}
+B 5 52.5 167.5 57.5 172.5 {name=VDD dir=inout}
+B 5 122.5 167.5 127.5 172.5 {name=VSS dir=inout}
+B 5 207.5 67.5 212.5 72.5 {name=VOUT dir=out}
+T {@name} 8 8 0 0 0.2 0.2 {}
+T {ECG DIFF} 45 45 0 0 0.35 0.35 {}
+T {fc=152 Hz} 52 78 0 0 0.25 0.25 {}
+T {VIN} 8 55 0 0 0.2 0.2 {}
+T {VOUT} 138 55 0 0 0.2 0.2 {}
+T {VREF} 35 -22 0 0 0.18 0.18 {}
+T {BIAS} 84 -22 0 0 0.18 0.18 {}
+T {VDD} 40 145 0 0 0.18 0.18 {}
+T {VSS} 112 145 0 0 0.18 0.18 {}
+

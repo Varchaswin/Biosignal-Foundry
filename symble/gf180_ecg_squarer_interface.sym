@@ -1,0 +1,27 @@
+v {xschem version=3.4.8RC file_version=1.3}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=XSQI"
+}
+V {}
+S {}
+F {}
+E {}
+B 4 0 0 220 180 {fill=no}
+L 4 -30 90 0 90 {}
+L 4 220 90 250 90 {}
+L 7 55 180 55 210 {}
+L 7 155 180 155 210 {}
+B 5 -32.5 87.5 -27.5 92.5 {name=ISQ dir=in}
+B 5 247.5 87.5 252.5 92.5 {name=VINT dir=inout}
+B 5 52.5 207.5 57.5 212.5 {name=VDD dir=inout}
+B 5 152.5 207.5 157.5 212.5 {name=VSS dir=inout}
+T {@name} 8 8 0 0 0.2 0.2 {}
+T {SQUARER} 69 48 0 0 0.33 0.33 {}
+T {INTERFACE} 62 75 0 0 0.33 0.33 {}
+T {PMOS mirror + MIM} 43 119 0 0 0.22 0.22 {}
+T {ISQ} 8 77 0 0 0.2 0.2 {}
+T {VINT} 182 77 0 0 0.2 0.2 {}
+T {VDD} 42 184 0 0 0.18 0.18 {}
+T {VSS} 142 184 0 0 0.18 0.18 {}

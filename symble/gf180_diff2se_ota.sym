@@ -1,0 +1,27 @@
+v {xschem version=3.4.8RC file_version=1.3}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname WTAIL=@WTAIL LTAIL=@LTAIL WIN=@WIN LIN=@LIN WMIR=@WMIR LMIR=@LMIR CCOMP=@CCOMP"
+template="name=x1 WTAIL=0.9u LTAIL=7.25u WIN=1.2u LIN=2u WMIR=0.6u LMIR=1.2u CCOMP=1p"}
+V {}
+S {}
+F {}
+E {}
+L 4 -80 -70 -80 70 {}
+L 4 -80 -70 50 0 {}
+L 4 50 0 -80 70 {}
+L 7 -100 -25 -80 -25 {}
+L 7 -100 25 -80 25 {}
+L 7 50 0 70 0 {}
+L 7 -20 -90 -20 -60 {}
+L 7 0 60 0 90 {}
+L 7 30 60 30 90 {}
+B 5 -102.5 -27.5 -97.5 -22.5 {name=VINP dir=in}
+B 5 -102.5 22.5 -97.5 27.5 {name=VINN dir=in}
+B 5 67.5 -2.5 72.5 2.5 {name=VOUT dir=out}
+B 5 -22.5 -92.5 -17.5 -87.5 {name=VBIAS dir=in}
+B 5 -2.5 87.5 2.5 92.5 {name=VDD dir=inout}
+B 5 27.5 87.5 32.5 92.5 {name=VSS dir=inout}
+T {@name} -50 -52 0 0 0.2 0.2 {}
+T {OTA} -25 -10 0 0 0.3 0.3 {}
+
