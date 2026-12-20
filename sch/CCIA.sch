@@ -144,19 +144,19 @@ spiceprefix=X
 C {lab_wire.sym} -50 -180 0 1 {name=p36 sig_type=std_logic lab=vout_p}
 C {lab_wire.sym} -220 -180 0 0 {name=p38 sig_type=std_logic lab=ota_in_p}
 C {lab_wire.sym} -120 -110 0 0 {name=p39 sig_type=std_logic lab=pr_p_mid}
-C {symbols/cap_mim_2f0fF.sym} -350 -20 3 0 {name=CFB_P
+C {symbols/cap_mim_2f0fF.sym} -350 -20 1 1 {name=CFB_P
 W=10e-6
 L=5e-6
 model=cap_mim_2f0fF
 spiceprefix=X
 m=1}
-C {symbols/cap_mim_2f0fF.sym} -350 220 3 0 {name=CFB_N
+C {symbols/cap_mim_2f0fF.sym} -350 220 1 1 {name=CFB_N
 W=10e-6
 L=5e-6
 model=cap_mim_2f0fF
 spiceprefix=X
 m=1}
-C {symbols/cap_mim_2f0fF.sym} -350 60 3 0 {name=CIN_P
+C {symbols/cap_mim_2f0fF.sym} -350 60 1 1 {name=CIN_P
 W=25e-6
 L=100e-6
 model=cap_mim_2f0fF
