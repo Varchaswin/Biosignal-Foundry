@@ -337,9 +337,9 @@ XMPSEUDO_P_L pr_p_mid pr_p_mid ota_in_p ota_in_p pfet_03v3 L=2u W=0.42u nf=1 ad=
 + pd='2*int((nf+1)/2) * (W/nf + 0.18u)' ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
 XMPSEUDO_P_R pr_p_mid pr_p_mid vout_p vout_p pfet_03v3 L=2u W=0.42u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u'
 + pd='2*int((nf+1)/2) * (W/nf + 0.18u)' ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
-XCFB_P vout_n ota_in_p cap_mim_2f0fF c_width=10e-6 c_length=5e-6
-XCFB_N vout_p ota_in_n cap_mim_2f0fF c_width=10e-6 c_length=5e-6
-XCIN_P vin_p ota_in_p cap_mim_2f0fF c_width=25e-6 c_length=100e-6
+XCFB_P ota_in_p vout_n cap_mim_2f0fF c_width=10e-6 c_length=5e-6
+XCFB_N ota_in_n vout_p cap_mim_2f0fF c_width=10e-6 c_length=5e-6
+XCIN_P ota_in_p vin_p cap_mim_2f0fF c_width=25e-6 c_length=100e-6
 XCIN_N ota_in_n vin_n cap_mim_2f0fF c_width=25e-6 c_length=100e-6
 .ends
 
